@@ -1,0 +1,456 @@
+[
+ {
+  "place_id": "586311887523383",
+  "name": "Mobilis Agence Commerciale",
+  "address": "N20",
+  "locality": "Boucheghouf ⴱⵓ ⵛⴻⵇⵇⵓⴼ بوشقوف",
+  "region": "قالمة ⴳⴰⵍⵎⴰ",
+  "lat": 36.4711121,
+  "lng": 7.72649004,
+  "phone": "",
+  "hours": [
+   "Sun 9:00 AM - 5:00 PM",
+   "Mon 9:00 AM - 5:00 PM",
+   "Tue 9:00 AM - 5:00 PM",
+   "Wed 9:00 AM - 5:00 PM",
+   "Thu 9:00 AM - 5:00 PM",
+   "Sat 9:00 AM - 5:00 PM"
+  ]
+ },
+ {
+  "place_id": "2698815183653308",
+  "name": "Mobilis Agence Commerciale Hamma Bouziane",
+  "address": "N° 239 rue du FLN, Hamma Bouziane",
+  "locality": "Hamma Bouziane ⵃⴰⵎⴰ ⴱⵓⵣⵉⵢⵢⴰⵏ حامة بوزيان",
+  "region": "قسنطينة ⵇⵙⵏⵟⵉⵏⴰ",
+  "lat": 36.42136724,
+  "lng": 6.59832554,
+  "phone": "",
+  "hours": [
+   "Sun 9:00 AM - 5:00 PM",
+   "Mon 9:00 AM - 5:00 PM",
+   "Tue 9:00 AM - 5:00 PM",
+   "Wed 9:00 AM - 5:00 PM",
+   "Thu 9:00 AM - 5:00 PM",
+   "Sat 9:00 AM - 5:00 PM"
+  ]
+ },
+ {
+  "place_id": "1355727672459795",
+  "name": "Mobilis Agence Commerciale",
+  "address": "",
+  "locality": "أم البواقي",
+  "region": "أم البواقي",
+  "lat": 35.87123238,
+  "lng": 7.10842533,
+  "phone": "",
+  "hours": [
+   "Sun 8:00 AM - 6:00 PM",
+   "Mon 8:00 AM - 6:00 PM",
+   "Tue 8:00 AM - 6:00 PM",
+   "Wed 8:00 AM - 6:00 PM",
+   "Thu 8:00 AM - 6:00 PM",
+   "Sat 8:00 AM - 6:00 PM"
+  ]
+ },
+ {
+  "place_id": "914596974163674",
+  "name": "Mobilis Agence Commerciale",
+  "address": "Rue de Amara Youcef",
+  "locality": "البليدة",
+  "region": "البليدة",
+  "lat": 36.47329265,
+  "lng": 2.82408689,
+  "phone": "",
+  "hours": [
+   "Sun 8:00 AM - 6:00 PM",
+   "Mon 8:00 AM - 6:00 PM",
+   "Tue 8:00 AM - 6:00 PM",
+   "Wed 8:00 AM - 6:00 PM",
+   "Thu 8:00 AM - 6:00 PM",
+   "Sat 8:00 AM - 6:00 PM"
+  ]
+ },
+ {
+  "place_id": "1008005851372526",
+  "name": "Mobilis Agence Commerciale",
+  "address": "Aéroport Rabah Bitat",
+  "locality": "البوني",
+  "region": "عنابة",
+  "lat": 36.82362008,
+  "lng": 7.8211087,
+  "phone": "",
+  "hours": [
+   "Sun 9:00 AM - 5:00 PM",
+   "Mon 9:00 AM - 5:00 PM",
+   "Tue 9:00 AM - 5:00 PM",
+   "Wed 9:00 AM - 5:00 PM",
+   "Thu 9:00 AM - 5:00 PM",
+   "Sat 9:00 AM - 5:00 PM"
+  ]
+ },
+ {
+  "place_id": "1536199514297028",
+  "name": "Mobilis Agence Commerciale",
+  "address": "Boulevard Colonel Bougara",
+  "locality": "الجزائر",
+  "region": "الجزائر",
+  "lat": 36.76842987,
+  "lng": 3.03204869,
+  "phone": "+213660110060",
+  "hours": [
+   "Sun 8:00 AM - 7:00 PM",
+   "Mon 8:00 AM - 7:00 PM",
+   "Tue 8:00 AM - 7:00 PM",
+   "Wed 8:00 AM - 7:00 PM",
+   "Thu 8:00 AM - 7:00 PM",
+   "Sat 8:00 AM - 7:00 PM"
+  ]
+ },
+ {
+  "place_id": "584446264504705",
+  "name": "Mobilis Agence Commerciale 1er Mai",
+  "address": "05 Rue Lahcen Mimouni, Place du 1er Mai",
+  "locality": "الجزائر",
+  "region": "الجزائر",
+  "lat": 36.76038676,
+  "lng": 3.05784562,
+  "phone": "",
+  "hours": [
+   "Sun 8:00 AM - 7:00 PM",
+   "Mon 8:00 AM - 7:00 PM",
+   "Tue 8:00 AM - 7:00 PM",
+   "Wed 8:00 AM - 7:00 PM",
+   "Thu 8:00 AM - 7:00 PM",
+   "Sat 8:00 AM - 7:00 PM"
+  ]
+ },
+ {
+  "place_id": "961937325875452",
+  "name": "Mobilis Agence Commerciale Bab Ezzouar",
+  "address": "en face Commissariat de Police",
+  "locality": "الجزائر",
+  "region": "الجزائر",
+  "lat": 36.72018882,
+  "lng": 3.18025346,
+  "phone": "",
+  "hours": [
+   "Sun 9:00 AM - 5:00 PM",
+   "Mon 9:00 AM - 5:00 PM",
+   "Tue 9:00 AM - 5:00 PM",
+   "Wed 9:00 AM - 5:00 PM",
+   "Thu 9:00 AM - 5:00 PM",
+   "Sat 9:00 AM - 5:00 PM"
+  ]
+ },
+ {
+  "place_id": "1447625416198355",
+  "name": "Mobilis Agence Commerciale DELY BRAHIM",
+  "address": "",
+  "locality": "الجزائر",
+  "region": "الجزائر",
+  "lat": 36.75373967,
+  "lng": 2.98167287,
+  "phone": "+213660600888",
+  "hours": [
+   "Sun 8:00 AM - 6:00 PM",
+   "Mon 8:00 AM - 6:00 PM",
+   "Tue 8:00 AM - 6:00 PM",
+   "Wed 8:00 AM - 6:00 PM",
+   "Thu 8:00 AM - 6:00 PM",
+   "Fri 9:00 AM - 12:00 PM",
+   "Fri 3:00 PM - 6:00 PM",
+   "Sat 8:00 AM - 6:00 PM"
+  ]
+ },
+ {
+  "place_id": "626506116528496",
+  "name": "Mobilis Commercial Agency",
+  "address": "",
+  "locality": "الجزائر",
+  "region": "الجزائر",
+  "lat": 36.72946723,
+  "lng": 3.17893217,
+  "phone": "+213660000666",
+  "hours": [
+   "Sun 9:30 AM - 10:00 PM",
+   "Mon 9:00 AM - 10:00 PM",
+   "Tue 9:30 AM - 10:00 PM",
+   "Wed 9:30 AM - 10:00 PM",
+   "Thu 9:30 AM - 10:00 PM",
+   "Fri 9:00 AM - 12:00 PM",
+   "Fri 3:00 PM - 10:00 PM",
+   "Sat 9:30 AM - 10:00 PM"
+  ]
+ },
+ {
+  "place_id": "919961519919528",
+  "name": "Mobilis Agence Commerciale El Kheroub",
+  "address": "Avenue Yezlioui 01,ex 06 , El Khroub",
+  "locality": "الخروب",
+  "region": "قسنطينة",
+  "lat": 36.26211445,
+  "lng": 6.69138243,
+  "phone": "",
+  "hours": [
+   "Sun 8:00 AM - 7:00 PM",
+   "Mon 8:00 AM - 7:00 PM",
+   "Tue 8:00 AM - 7:00 PM",
+   "Wed 8:00 AM - 7:00 PM",
+   "Thu 8:00 AM - 7:00 PM",
+   "Sat 8:00 AM - 7:00 PM"
+  ]
+ },
+ {
+  "place_id": "1568132690499324",
+  "name": "Mobilis Agence Commerciale",
+  "address": "N° 23, Rue 08 mars",
+  "locality": "السانية",
+  "region": "وهران",
+  "lat": 35.64844463,
+  "lng": -0.61972695,
+  "phone": "+213655002999",
+  "hours": [
+   "Sun 9:00 AM - 5:00 PM",
+   "Mon 9:00 AM - 5:00 PM",
+   "Tue 9:00 AM - 5:00 PM",
+   "Wed 9:00 AM - 5:00 PM",
+   "Thu 9:00 AM - 5:00 PM",
+   "Sat 9:00 AM - 5:00 PM"
+  ]
+ },
+ {
+  "place_id": "888815903331412",
+  "name": "Mobilis Agence Commerciale",
+  "address": "",
+  "locality": "المدية",
+  "region": "المدية",
+  "lat": 36.26593964,
+  "lng": 2.75972135,
+  "phone": "+213660110093",
+  "hours": [
+   "Sun 8:00 AM - 6:00 PM",
+   "Mon 8:00 AM - 6:00 PM",
+   "Tue 8:00 AM - 6:00 PM",
+   "Wed 8:00 AM - 6:00 PM",
+   "Thu 8:00 AM - 6:00 PM",
+   "Sat 8:00 AM - 6:00 PM"
+  ]
+ },
+ {
+  "place_id": "4061698320766295",
+  "name": "Mobilis Agence Commerciale",
+  "address": "Rue Amara Rachid",
+  "locality": "برج منايل",
+  "region": "بومرداس",
+  "lat": 36.7435606,
+  "lng": 3.71612288,
+  "phone": "",
+  "hours": [
+   "Sun 9:00 AM - 5:00 PM",
+   "Mon 9:00 AM - 5:00 PM",
+   "Tue 9:00 AM - 5:00 PM",
+   "Wed 9:00 AM - 5:00 PM",
+   "Thu 9:00 AM - 5:00 PM",
+   "Sat 9:00 AM - 5:00 PM"
+  ]
+ },
+ {
+  "place_id": "2155747224839903",
+  "name": "Mobilis Agence Commerciale Staoueli",
+  "address": "Rue Hadjeri Ahmed",
+  "locality": "سطاوالي",
+  "region": "الجزائر",
+  "lat": 36.75309538,
+  "lng": 2.8894483,
+  "phone": "",
+  "hours": [
+   "Sun 8:00 AM - 6:00 PM",
+   "Mon 8:00 AM - 6:00 PM",
+   "Tue 8:00 AM - 6:00 PM",
+   "Wed 8:00 AM - 6:00 PM",
+   "Thu 8:00 AM - 6:00 PM",
+   "Sat 8:00 AM - 6:00 PM"
+  ]
+ },
+ {
+  "place_id": "3791326351117490",
+  "name": "Mobilis Agence Commerciale",
+  "address": "N5",
+  "locality": "شلغوم العيد",
+  "region": "ميلة",
+  "lat": 36.15969801,
+  "lng": 6.16357095,
+  "phone": "+213660111624",
+  "hours": [
+   "Sun 9:00 AM - 5:00 PM",
+   "Mon 9:00 AM - 5:00 PM",
+   "Tue 9:00 AM - 5:00 PM",
+   "Wed 9:00 AM - 5:00 PM",
+   "Thu 9:00 AM - 5:00 PM",
+   "Sat 9:00 AM - 5:00 PM"
+  ]
+ },
+ {
+  "place_id": "495024300298353",
+  "name": "Mobilis Agence Commerciale",
+  "address": "Entrée N° 03, Rue des volontaires, face Rue Laamara Abdelkader",
+  "locality": "عنابة",
+  "region": "عنابة",
+  "lat": 36.90037204,
+  "lng": 7.75954523,
+  "phone": "+213660600666",
+  "hours": [
+   "Sun 8:00 AM - 6:00 PM",
+   "Mon 8:00 AM - 6:00 PM",
+   "Tue 8:00 AM - 6:00 PM",
+   "Wed 8:00 AM - 6:00 PM",
+   "Thu 8:00 AM - 6:00 PM",
+   "Sat 8:00 AM - 6:00 PM"
+  ]
+ },
+ {
+  "place_id": "1648202312471133",
+  "name": "Mobilis Agence Commerciale",
+  "address": "",
+  "locality": "عين البيضاء",
+  "region": "أم البواقي",
+  "lat": 35.7937098,
+  "lng": 7.39260581,
+  "phone": "",
+  "hours": [
+   "Sun 9:00 AM - 5:00 PM",
+   "Mon 9:00 AM - 5:00 PM",
+   "Tue 9:00 AM - 5:00 PM",
+   "Wed 9:00 AM - 5:00 PM",
+   "Thu 9:00 AM - 5:00 PM",
+   "Sat 9:00 AM - 5:00 PM"
+  ]
+ },
+ {
+  "place_id": "1381413843048085",
+  "name": "Mobilis Agence Commerciale",
+  "address": "",
+  "locality": "عين الدفلى",
+  "region": "عين الدفلى",
+  "lat": 36.25850987,
+  "lng": 1.95695287,
+  "phone": "+213660000666",
+  "hours": [
+   "Sun 8:00 AM - 6:00 PM",
+   "Mon 8:00 AM - 6:00 PM",
+   "Tue 8:00 AM - 6:00 PM",
+   "Wed 8:00 AM - 6:00 PM",
+   "Thu 8:00 AM - 6:00 PM",
+   "Sat 8:00 AM - 6:00 PM"
+  ]
+ },
+ {
+  "place_id": "1038808858007628",
+  "name": "Mobilis Agence Commerciale",
+  "address": "",
+  "locality": "عين الدفلى",
+  "region": "عين الدفلى",
+  "lat": 36.25670911,
+  "lng": 1.95333872,
+  "phone": "+213660000888",
+  "hours": [
+   "Sun 9:00 AM - 5:00 PM",
+   "Mon 9:00 AM - 5:00 PM",
+   "Tue 9:00 AM - 5:00 PM",
+   "Wed 9:00 AM - 5:00 PM",
+   "Thu 9:00 AM - 5:00 PM",
+   "Sat 9:00 AM - 5:00 PM"
+  ]
+ },
+ {
+  "place_id": "729772661804714",
+  "name": "Mobilis Agence Commerciale",
+  "address": "Bvd",
+  "locality": "عين مليلة",
+  "region": "أم البواقي",
+  "lat": 36.03858803,
+  "lng": 6.57048819,
+  "phone": "",
+  "hours": [
+   "Sun 9:00 AM - 5:00 PM",
+   "Mon 9:00 AM - 5:00 PM",
+   "Tue 9:00 AM - 5:00 PM",
+   "Wed 9:00 AM - 5:00 PM",
+   "Thu 9:00 AM - 5:00 PM",
+   "Sat 9:00 AM - 5:00 PM"
+  ]
+ },
+ {
+  "place_id": "562933793402137",
+  "name": "Mobilis Agence Commerciale",
+  "address": "",
+  "locality": "قالمة",
+  "region": "قالمة",
+  "lat": 36.46002986,
+  "lng": 7.43760542,
+  "phone": "",
+  "hours": [
+   "Sun 8:00 AM - 6:00 PM",
+   "Mon 8:00 AM - 6:00 PM",
+   "Tue 8:00 AM - 6:00 PM",
+   "Wed 8:00 AM - 6:00 PM",
+   "Thu 8:00 AM - 6:00 PM",
+   "Sat 8:00 AM - 6:00 PM"
+  ]
+ },
+ {
+  "place_id": "927716972438576",
+  "name": "Mobilis Agence Commerciale - Constantine",
+  "address": "",
+  "locality": "قسنطينة",
+  "region": "قسنطينة",
+  "lat": 36.36037911,
+  "lng": 6.63624718,
+  "phone": "+21331798285",
+  "hours": [
+   "Sun 8:00 AM - 6:00 PM",
+   "Mon 8:00 AM - 6:00 PM",
+   "Tue 8:00 AM - 6:00 PM",
+   "Wed 8:00 AM - 6:00 PM",
+   "Thu 8:00 AM - 6:00 PM",
+   "Sat 8:00 AM - 6:00 PM"
+  ]
+ },
+ {
+  "place_id": "943733667904249",
+  "name": "Mobilis Agence Commerciale",
+  "address": "Rue Bentoubal Said",
+  "locality": "ميلة",
+  "region": "ميلة",
+  "lat": 36.45119888,
+  "lng": 6.26448095,
+  "phone": "",
+  "hours": [
+   "Sun 8:00 AM - 7:00 PM",
+   "Mon 8:00 AM - 7:00 PM",
+   "Tue 8:00 AM - 7:00 PM",
+   "Wed 8:00 AM - 7:00 PM",
+   "Thu 8:00 AM - 7:00 PM",
+   "Sat 8:00 AM - 7:00 PM"
+  ]
+ },
+ {
+  "place_id": "1151683679880386",
+  "name": "Mobilis Agence Commerciale",
+  "address": "Rue de Tlemcen",
+  "locality": "وهران",
+  "region": "وهران",
+  "lat": 35.69746334,
+  "lng": -0.61564709,
+  "phone": "+213660600666",
+  "hours": [
+   "Sun 8:00 AM - 6:00 PM",
+   "Mon 8:00 AM - 6:00 PM",
+   "Tue 8:00 AM - 6:00 PM",
+   "Wed 8:00 AM - 6:00 PM",
+   "Thu 8:00 AM - 6:00 PM",
+   "Sat 8:00 AM - 6:00 PM"
+  ]
+ }
+]

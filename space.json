@@ -1,0 +1,8 @@
+{
+  "description": "An unofficial premium telecom customer-care web app for Algeria with dashboard, packages, recharge, consumption, billing, support, notifications, offers, agencies and admin.",
+  "entry": "client/dist/index.html",
+  "name": "DZ MobilisCare Experience",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "dz-mobiliscare-experience"
+}

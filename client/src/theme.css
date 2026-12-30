@@ -1,0 +1,231 @@
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&family=Cairo:wght@600;700;800;900&display=swap');
+@import "tailwindcss";
+@import "tailwindcss-safe-area";
+
+@theme {
+  --text-xs: 12px;
+  --text-xs--line-height: 16px;
+  --text-sm: 14px;
+  --text-sm--line-height: 20px;
+  --text-base: 16px;
+  --text-base--line-height: 24px;
+  --text-lg: 18px;
+  --text-lg--line-height: 28px;
+  --text-xl: 20px;
+  --text-xl--line-height: 28px;
+  --text-2xl: 24px;
+  --text-2xl--line-height: 32px;
+  --text-3xl: 30px;
+  --text-3xl--line-height: 36px;
+  --text-4xl: 36px;
+  --text-4xl--line-height: 40px;
+  --text-5xl: 48px;
+  --text-5xl--line-height: 52px;
+  --font-sans: "Tajawal", "Cairo", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+:root {
+  color-scheme: light;
+  --bg: #eef7f1;
+  --surface: #ffffff;
+  --surface-2: #f4faf6;
+  --text: #0b1f16;
+  --dim: #5b7267;
+  --border: #d8eadf;
+  --accent: #009444;
+  --accent-deep: #00582e;
+  --accent-ink: #063d22;
+  --lime: #7ac74f;
+  --amber: #f5a623;
+  --danger: #d92d20;
+  --on-accent: #ffffff;
+  --radius: 20px;
+  --hero-grad: linear-gradient(135deg, #003d20 0%, #00582e 45%, #009444 100%);
+  --shadow: 0 10px 30px rgba(0, 88, 46, 0.10);
+  --space-surface: var(--surface);
+  --space-surface-alt: var(--surface-2);
+  --space-muted: var(--dim);
+  --space-border: var(--border);
+  --space-accent: var(--accent);
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #07130d;
+  --surface: #0d2016;
+  --surface-2: #10281b;
+  --text: #eaf6ee;
+  --dim: #93b3a1;
+  --border: #1c3a29;
+  --accent: #19b85c;
+  --accent-deep: #0a6e3c;
+  --accent-ink: #b9f0cd;
+  --lime: #9be15d;
+  --amber: #ffb84d;
+  --danger: #ff6b5e;
+  --on-accent: #04150b;
+  --hero-grad: linear-gradient(135deg, #02120a 0%, #063d22 50%, #0a6e3c 100%);
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]):not([data-theme="dark"]) {
+    color-scheme: dark;
+    --bg: #07130d;
+    --surface: #0d2016;
+    --surface-2: #10281b;
+    --text: #eaf6ee;
+    --dim: #93b3a1;
+    --border: #1c3a29;
+    --accent: #19b85c;
+    --accent-deep: #0a6e3c;
+    --accent-ink: #b9f0cd;
+    --lime: #9be15d;
+    --amber: #ffb84d;
+    --danger: #ff6b5e;
+    --on-accent: #04150b;
+    --hero-grad: linear-gradient(135deg, #02120a 0%, #063d22 50%, #0a6e3c 100%);
+    --shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+  }
+}
+
+html, body {
+  font-family: var(--font-sans);
+  background: var(--bg);
+  color: var(--text);
+}
+
+@layer base {
+  button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) {
+    min-height: 2.25rem;
+  }
+  input, select, textarea {
+    font-family: inherit;
+  }
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.hero-grad { background: var(--hero-grad); }
+
+.glass {
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  backdrop-filter: blur(10px);
+}
+
+.field {
+  width: 100%;
+  border: 1.5px solid var(--border);
+  background: var(--surface-2);
+  color: var(--text);
+  border-radius: 14px;
+  padding: 0.7rem 0.9rem;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+/* Phone numbers always show their digits — never masked as dots.
+   Only password fields use dot masking. */
+input[type="tel"] {
+  -webkit-text-security: none;
+  letter-spacing: normal;
+}
+.field:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 22%, transparent);
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--accent-deep), var(--accent));
+  color: #fff;
+  font-weight: 800;
+  border-radius: 16px;
+  padding: 0.8rem 1.2rem;
+  transition: transform 0.12s ease, opacity 0.25s ease, filter 0.25s ease, box-shadow 0.25s ease;
+  box-shadow: 0 8px 20px rgba(0, 148, 68, 0.30);
+}
+.btn-primary:active { transform: scale(0.98); }
+/* "Off" state: dimmed and desaturated until the form is complete, then the
+   button lights up with its full gradient and glow. */
+.btn-primary:disabled {
+  opacity: 0.45;
+  filter: grayscale(0.65);
+  box-shadow: none;
+  cursor: not-allowed;
+}
+
+.btn-ghost {
+  background: var(--surface-2);
+  border: 1.5px solid var(--border);
+  color: var(--text);
+  font-weight: 700;
+  border-radius: 16px;
+  padding: 0.8rem 1.2rem;
+  transition: transform 0.12s ease;
+}
+.btn-ghost:active { transform: scale(0.98); }
+
+.chip {
+  border: 1.5px solid var(--border);
+  background: var(--surface);
+  color: var(--dim);
+  border-radius: 999px;
+  padding: 0.45rem 0.95rem;
+  font-weight: 700;
+  font-size: 0.875rem;
+  white-space: nowrap;
+  transition: all 0.15s ease;
+}
+.chip[data-active="true"] {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.fade-up { animation: fade-up 0.45s cubic-bezier(0.22, 1, 0.36, 1) both; }
+
+@keyframes splash-pulse {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.06); opacity: 0.92; }
+}
+.splash-pulse { animation: splash-pulse 1.6s ease-in-out infinite; }
+
+@keyframes wave-ring {
+  0% { transform: scale(0.6); opacity: 0.55; }
+  100% { transform: scale(1.9); opacity: 0; }
+}
+.wave-ring { animation: wave-ring 2.2s ease-out infinite; }
+
+@keyframes shimmer {
+  from { background-position: 200% 0; }
+  to { background-position: -200% 0; }
+}
+
+@keyframes toast-in {
+  from { opacity: 0; transform: translateY(16px) scale(0.97); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+.toast-in { animation: toast-in 0.3s cubic-bezier(0.22, 1, 0.36, 1) both; }
+
+@keyframes sheet-in {
+  from { opacity: 0; transform: translateY(28px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.sheet-in { animation: sheet-in 0.32s cubic-bezier(0.22, 1, 0.36, 1) both; }
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { scrollbar-width: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  .fade-up, .splash-pulse, .wave-ring, .toast-in, .sheet-in { animation: none; }
+}
